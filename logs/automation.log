@@ -1,0 +1,16 @@
+2026-03-14 13:36:05 INFO  AutomationLog - ===== Test Suite Started =====
+2026-03-14 13:36:05 INFO  AutomationLog - ===== Test Suite Finished =====
+2026-03-14 13:40:42 INFO  AutomationLog - ===== Test Suite Started =====
+2026-03-14 13:40:42 INFO  AutomationLog - ===== Test Suite Finished =====
+2026-03-14 13:45:40 INFO  AutomationLog - ===== Test Suite Started =====
+2026-03-14 13:45:43 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2026-03-14 13:45:43 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2026-03-14 13:45:43 INFO  AutomationLog - Starting Sauce Labs Login Test
+2026-03-14 13:45:44 INFO  AutomationLog - Entering username
+2026-03-14 13:45:44 INFO  AutomationLog - Entering password
+2026-03-14 13:45:44 INFO  AutomationLog - Clicking login button
+2026-03-14 13:45:44 INFO  AutomationLog - Login successful
+2026-03-14 13:45:44 INFO  AutomationLog - ===== Starting Test: sampletest1 =====
+2026-03-14 13:45:44 INFO  AutomationLog - Starting Sauce Labs Login Test
+2026-03-14 13:45:44 INFO  AutomationLog - Browser closed
+2026-03-14 13:45:45 INFO  AutomationLog - ===== Test Suite Finished =====
