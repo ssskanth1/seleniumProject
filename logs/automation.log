@@ -14,3 +14,135 @@
 2026-03-14 13:45:44 INFO  AutomationLog - Starting Sauce Labs Login Test
 2026-03-14 13:45:44 INFO  AutomationLog - Browser closed
 2026-03-14 13:45:45 INFO  AutomationLog - ===== Test Suite Finished =====
+2026-03-29 00:57:34 INFO  AutomationLog - ===== Test Suite Started =====
+2026-03-29 00:57:37 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2026-03-29 00:57:37 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2026-03-29 00:57:37 INFO  AutomationLog - Starting Sauce Labs Login Test
+2026-03-29 00:57:38 ERROR AutomationLog - Test failed: loginTest
+2026-03-29 00:57:38 INFO  AutomationLog - ===== Starting Test: verifyProductsAreDisplayedOnDashboard =====
+2026-03-29 00:57:39 ERROR AutomationLog - Test failed: verifyProductsAreDisplayedOnDashboard
+2026-03-29 00:57:39 INFO  AutomationLog - ===== Starting Test: verifyAddToCartUpdatesCartBadge =====
+2026-03-29 00:57:39 ERROR AutomationLog - Test failed: verifyAddToCartUpdatesCartBadge
+2026-03-29 00:57:39 INFO  AutomationLog - ===== Starting Test: verifyUserNavigatesToProductDetailsPage =====
+2026-03-29 00:57:39 ERROR AutomationLog - Test failed: verifyUserNavigatesToProductDetailsPage
+2026-03-29 00:57:39 INFO  AutomationLog - ===== Starting Test: verifyDashboardUIElementsVisibility =====
+2026-03-29 00:57:39 ERROR AutomationLog - Test failed: verifyDashboardUIElementsVisibility
+2026-03-29 00:57:39 INFO  AutomationLog - ===== Starting Test: verifyLogoutLoginIsUnsuccessful =====
+2026-03-29 00:57:39 ERROR AutomationLog - Test failed: verifyLogoutLoginIsUnsuccessful
+2026-03-29 00:57:40 INFO  AutomationLog - Browser closed
+2026-03-29 00:57:40 INFO  AutomationLog - ===== Test Suite Finished =====
+2026-03-29 01:16:31 INFO  AutomationLog - ===== Test Suite Started =====
+2026-03-29 01:16:33 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2026-03-29 01:16:33 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2026-03-29 01:16:33 INFO  AutomationLog - Starting Sauce Labs Login Test
+2026-03-29 01:16:35 INFO  AutomationLog - ===== Starting Test: verifyProductsAreDisplayedOnDashboard =====
+2026-03-29 01:16:35 INFO  AutomationLog - ===== Starting Test: verifyAddToCartUpdatesCartBadge =====
+2026-03-29 01:16:35 INFO  AutomationLog - ===== Starting Test: verifyUserNavigatesToProductDetailsPage =====
+2026-03-29 01:16:35 INFO  AutomationLog - ===== Starting Test: verifyDashboardUIElementsVisibility =====
+2026-03-29 01:16:35 INFO  AutomationLog - ===== Starting Test: verifyLogoutLoginIsUnsuccessful =====
+2026-03-29 01:16:36 ERROR AutomationLog - Test failed: verifyLogoutLoginIsUnsuccessful
+2026-03-29 01:16:36 INFO  AutomationLog - Browser closed
+2026-03-29 01:16:36 INFO  AutomationLog - ===== Test Suite Finished =====
+2026-03-29 01:22:56 INFO  AutomationLog - ===== Test Suite Started =====
+2026-03-29 01:22:57 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2026-03-29 01:22:57 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2026-03-29 01:22:58 INFO  AutomationLog - Starting Sauce Labs Login Test
+2026-03-29 01:22:58 INFO  AutomationLog - ===== Starting Test: verifyProductsAreDisplayedOnDashboard =====
+2026-03-29 01:22:59 INFO  AutomationLog - ===== Starting Test: verifyAddToCartUpdatesCartBadge =====
+2026-03-29 01:22:59 INFO  AutomationLog - ===== Starting Test: verifyUserNavigatesToProductDetailsPage =====
+2026-03-29 01:22:59 INFO  AutomationLog - ===== Starting Test: verifyDashboardUIElementsVisibility =====
+2026-03-29 01:22:59 INFO  AutomationLog - ===== Starting Test: verifyLogoutLoginIsUnsuccessful =====
+2026-03-29 01:23:01 INFO  AutomationLog - Browser closed
+2026-03-29 01:23:01 INFO  AutomationLog - ===== Test Suite Finished =====
+2026-03-29 12:29:01 INFO  AutomationLog - ===== Test Suite Started =====
+2026-03-29 12:29:03 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2026-03-29 12:29:03 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2026-03-29 12:29:03 ERROR AutomationLog - Test failed: loginTest
+2026-03-29 12:29:03 INFO  AutomationLog - Browser closed
+2026-03-29 12:29:04 INFO  AutomationLog - ===== Test Suite Finished =====
+2026-03-29 12:36:20 INFO  AutomationLog - ===== Test Suite Started =====
+2026-03-29 12:36:22 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2026-03-29 12:36:22 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2026-03-29 12:36:22 INFO  AutomationLog - Starting Sauce Labs Login Test
+2026-03-29 12:36:22 INFO  AutomationLog - Login successful
+2026-03-29 12:36:22 INFO  AutomationLog - ===== Starting Test: verifySortByPriceLowToHigh =====
+2026-03-29 12:36:23 INFO  AutomationLog - Price sorting verification passed.
+2026-03-29 12:36:23 INFO  AutomationLog - Browser closed
+2026-03-29 12:36:23 INFO  AutomationLog - ===== Test Suite Finished =====
+2026-03-29 13:37:39 INFO  AutomationLog - ===== Test Suite Started =====
+2026-03-29 13:37:42 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2026-03-29 13:37:42 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2026-03-29 13:37:42 INFO  AutomationLog - Starting Sauce Labs Login Test
+2026-03-29 13:37:43 INFO  AutomationLog - ===== Starting Test: verifyProductsAreDisplayedOnDashboard =====
+2026-03-29 13:37:43 INFO  AutomationLog - ===== Starting Test: verifyAddToCartUpdatesCartBadge =====
+2026-03-29 13:37:43 INFO  AutomationLog - ===== Starting Test: verifyUserNavigatesToProductDetailsPage =====
+2026-03-29 13:37:43 INFO  AutomationLog - ===== Starting Test: verifyDashboardUIElementsVisibility =====
+2026-03-29 13:37:43 INFO  AutomationLog - ===== Starting Test: verifyLogoutLoginIsUnsuccessful =====
+2026-03-29 13:37:44 INFO  AutomationLog - Browser closed
+2026-03-29 13:37:44 INFO  AutomationLog - ===== Test Suite Finished =====
+2026-04-16 08:20:01 INFO  AutomationLog - ===== Test Suite Started =====
+2026-04-16 08:20:05 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2026-04-16 08:20:05 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2026-04-16 08:20:05 INFO  AutomationLog - Test Started: loginTest
+2026-04-16 08:20:06 INFO  AutomationLog - Test Passed: loginTest
+2026-04-16 08:20:06 INFO  AutomationLog - ===== Starting Test: verifyProductsAreDisplayedOnDashboard =====
+2026-04-16 08:20:06 INFO  AutomationLog - Test Started: verifyProductsAreDisplayedOnDashboard
+2026-04-16 08:20:06 INFO  AutomationLog - Test Passed: verifyProductsAreDisplayedOnDashboard
+2026-04-16 08:20:06 INFO  AutomationLog - ===== Starting Test: verifyAddToCartUpdatesCartBadge =====
+2026-04-16 08:20:06 INFO  AutomationLog - Test Started: verifyAddToCartUpdatesCartBadge
+2026-04-16 08:20:06 INFO  AutomationLog - Test Passed: verifyAddToCartUpdatesCartBadge
+2026-04-16 08:20:06 INFO  AutomationLog - ===== Starting Test: verifyUserNavigatesToProductDetailsPage =====
+2026-04-16 08:20:06 INFO  AutomationLog - Test Started: verifyUserNavigatesToProductDetailsPage
+2026-04-16 08:20:06 INFO  AutomationLog - Test Passed: verifyUserNavigatesToProductDetailsPage
+2026-04-16 08:20:06 INFO  AutomationLog - ===== Starting Test: verifyDashboardUIElementsVisibility =====
+2026-04-16 08:20:06 INFO  AutomationLog - Test Started: verifyDashboardUIElementsVisibility
+2026-04-16 08:20:06 INFO  AutomationLog - Test Passed: verifyDashboardUIElementsVisibility
+2026-04-16 08:20:06 INFO  AutomationLog - ===== Starting Test: verifyLogoutLoginIsUnsuccessful =====
+2026-04-16 08:20:06 INFO  AutomationLog - Test Started: verifyLogoutLoginIsUnsuccessful
+2026-04-16 08:20:07 INFO  AutomationLog - Test Passed: verifyLogoutLoginIsUnsuccessful
+2026-04-16 08:20:07 INFO  AutomationLog - Browser closed
+2026-04-16 08:20:07 INFO  AutomationLog - ===== Test Suite Finished =====
+2026-04-16 08:43:02 INFO  AutomationLog - ===== Test Suite Started =====
+2026-04-16 08:43:04 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2026-04-16 08:43:04 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2026-04-16 08:43:04 INFO  AutomationLog - Test Started: loginTest
+2026-04-16 08:43:06 INFO  AutomationLog - Test Passed: loginTest
+2026-04-16 08:43:06 INFO  AutomationLog - ===== Starting Test: verifyProductsAreDisplayedOnDashboard =====
+2026-04-16 08:43:06 INFO  AutomationLog - Test Started: verifyProductsAreDisplayedOnDashboard
+2026-04-16 08:43:06 INFO  AutomationLog - Test Passed: verifyProductsAreDisplayedOnDashboard
+2026-04-16 08:43:06 INFO  AutomationLog - ===== Starting Test: verifyAddToCartUpdatesCartBadge =====
+2026-04-16 08:43:06 INFO  AutomationLog - Test Started: verifyAddToCartUpdatesCartBadge
+2026-04-16 08:43:06 INFO  AutomationLog - Test Passed: verifyAddToCartUpdatesCartBadge
+2026-04-16 08:43:06 INFO  AutomationLog - ===== Starting Test: verifyUserNavigatesToProductDetailsPage =====
+2026-04-16 08:43:06 INFO  AutomationLog - Test Started: verifyUserNavigatesToProductDetailsPage
+2026-04-16 08:43:06 INFO  AutomationLog - Test Passed: verifyUserNavigatesToProductDetailsPage
+2026-04-16 08:43:06 INFO  AutomationLog - ===== Starting Test: verifyDashboardUIElementsVisibility =====
+2026-04-16 08:43:06 INFO  AutomationLog - Test Started: verifyDashboardUIElementsVisibility
+2026-04-16 08:43:06 INFO  AutomationLog - Test Passed: verifyDashboardUIElementsVisibility
+2026-04-16 08:43:06 INFO  AutomationLog - ===== Starting Test: verifyLogoutLoginIsUnsuccessful =====
+2026-04-16 08:43:06 INFO  AutomationLog - Test Started: verifyLogoutLoginIsUnsuccessful
+2026-04-16 08:43:07 INFO  AutomationLog - Test Passed: verifyLogoutLoginIsUnsuccessful
+2026-04-16 08:43:07 INFO  AutomationLog - Browser closed
+2026-04-16 08:43:07 INFO  AutomationLog - ===== Test Suite Finished =====
+2026-04-16 08:45:53 INFO  AutomationLog - ===== Test Suite Started =====
+2026-04-16 08:45:55 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2026-04-16 08:45:55 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2026-04-16 08:45:55 INFO  AutomationLog - Test Started: loginTest
+2026-04-16 08:45:55 INFO  AutomationLog - Test Passed: loginTest
+2026-04-16 08:45:55 INFO  AutomationLog - ===== Starting Test: verifyProductsAreDisplayedOnDashboard =====
+2026-04-16 08:45:55 INFO  AutomationLog - Test Started: verifyProductsAreDisplayedOnDashboard
+2026-04-16 08:45:55 INFO  AutomationLog - Test Passed: verifyProductsAreDisplayedOnDashboard
+2026-04-16 08:45:55 INFO  AutomationLog - ===== Starting Test: verifyAddToCartUpdatesCartBadge =====
+2026-04-16 08:45:55 INFO  AutomationLog - Test Started: verifyAddToCartUpdatesCartBadge
+2026-04-16 08:45:56 INFO  AutomationLog - Test Passed: verifyAddToCartUpdatesCartBadge
+2026-04-16 08:45:56 INFO  AutomationLog - ===== Starting Test: verifyUserNavigatesToProductDetailsPage =====
+2026-04-16 08:45:56 INFO  AutomationLog - Test Started: verifyUserNavigatesToProductDetailsPage
+2026-04-16 08:45:56 INFO  AutomationLog - Test Passed: verifyUserNavigatesToProductDetailsPage
+2026-04-16 08:45:56 INFO  AutomationLog - ===== Starting Test: verifyDashboardUIElementsVisibility =====
+2026-04-16 08:45:56 INFO  AutomationLog - Test Started: verifyDashboardUIElementsVisibility
+2026-04-16 08:45:56 INFO  AutomationLog - Test Passed: verifyDashboardUIElementsVisibility
+2026-04-16 08:45:56 INFO  AutomationLog - ===== Starting Test: verifyLogoutLoginIsUnsuccessful =====
+2026-04-16 08:45:56 INFO  AutomationLog - Test Started: verifyLogoutLoginIsUnsuccessful
+2026-04-16 08:45:56 INFO  AutomationLog - Test Passed: verifyLogoutLoginIsUnsuccessful
+2026-04-16 08:45:57 INFO  AutomationLog - Browser closed
+2026-04-16 08:45:57 INFO  AutomationLog - ===== Test Suite Finished =====

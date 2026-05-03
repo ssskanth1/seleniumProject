@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="UIVerificationTest.IframeTest">
+      <class name="RestAssured.POJOPostTest">
         <methods>
-          <include name="iframetestvalidation"/>
+          <include name="createUserUsingPOJO"/>
         </methods>
-      </class> <!-- UIVerificationTest.IframeTest -->
+      </class> <!-- RestAssured.POJOPostTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

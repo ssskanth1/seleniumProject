@@ -1,25 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-03-21T11:10:45 IST" name="Default suite" finished-at="2026-03-21T11:10:54 IST" duration-ms="9494">
+  <suite started-at="2026-04-16T08:45:53 IST" name="Suite" finished-at="2026-04-16T08:45:57 IST" duration-ms="3275">
     <groups>
     </groups>
-    <test started-at="2026-03-21T11:10:45 IST" name="Default test" finished-at="2026-03-21T11:10:54 IST" duration-ms="9494">
-      <class name="UIVerificationTest.IframeTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:UIVerificationTest.IframeTest@4b6166aa]" started-at="2026-03-21T11:10:45 IST" name="setUp" finished-at="2026-03-21T11:10:54 IST" duration-ms="8971" status="PASS">
+    <test started-at="2026-04-16T08:45:53 IST" name="Test" finished-at="2026-04-16T08:45:57 IST" duration-ms="3275">
+      <class name="UIVerificationTest.dashboardTest">
+        <test-method is-config="true" signature="startReport()[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:53 IST" name="startReport" finished-at="2026-04-16T08:45:53 IST" duration-ms="204" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="iframetestvalidation()[pri:1, instance:UIVerificationTest.IframeTest@4b6166aa]" started-at="2026-03-21T11:10:54 IST" name="iframetestvalidation" finished-at="2026-03-21T11:10:54 IST" duration-ms="333" status="PASS">
+        </test-method> <!-- startReport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:53 IST" name="setup" finished-at="2026-04-16T08:45:55 IST" duration-ms="1555" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- iframetestvalidation -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:UIVerificationTest.IframeTest@4b6166aa]" started-at="2026-03-21T11:10:54 IST" name="tearDown" finished-at="2026-03-21T11:10:54 IST" duration-ms="129" status="PASS">
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="createExtentTest(java.lang.reflect.Method)[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:55 IST" name="createExtentTest" finished-at="2026-04-16T08:45:55 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void UIVerificationTest.dashboardTest.loginTest()]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- UIVerificationTest.IframeTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+        </test-method> <!-- createExtentTest -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:55 IST" name="initPageObjects" finished-at="2026-04-16T08:45:55 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method signature="loginTest()[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:55 IST" name="loginTest" finished-at="2026-04-16T08:45:55 IST" duration-ms="588" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="verifyProductsAreDisplayedOnDashboard()[pri:1, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:55 IST" name="verifyProductsAreDisplayedOnDashboard" finished-at="2026-04-16T08:45:55 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductsAreDisplayedOnDashboard -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:55 IST" name="initPageObjects" finished-at="2026-04-16T08:45:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method is-config="true" signature="createExtentTest(java.lang.reflect.Method)[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:55 IST" name="createExtentTest" finished-at="2026-04-16T08:45:55 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void UIVerificationTest.dashboardTest.verifyProductsAreDisplayedOnDashboard()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createExtentTest -->
+        <test-method signature="verifyAddToCartUpdatesCartBadge()[pri:2, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:55 IST" name="verifyAddToCartUpdatesCartBadge" finished-at="2026-04-16T08:45:56 IST" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCartUpdatesCartBadge -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:55 IST" name="initPageObjects" finished-at="2026-04-16T08:45:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method is-config="true" signature="createExtentTest(java.lang.reflect.Method)[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:55 IST" name="createExtentTest" finished-at="2026-04-16T08:45:55 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void UIVerificationTest.dashboardTest.verifyAddToCartUpdatesCartBadge()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createExtentTest -->
+        <test-method signature="verifyUserNavigatesToProductDetailsPage()[pri:3, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:56 IST" name="verifyUserNavigatesToProductDetailsPage" finished-at="2026-04-16T08:45:56 IST" duration-ms="94" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserNavigatesToProductDetailsPage -->
+        <test-method is-config="true" signature="createExtentTest(java.lang.reflect.Method)[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:56 IST" name="createExtentTest" finished-at="2026-04-16T08:45:56 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void UIVerificationTest.dashboardTest.verifyUserNavigatesToProductDetailsPage()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createExtentTest -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:56 IST" name="initPageObjects" finished-at="2026-04-16T08:45:56 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:56 IST" name="initPageObjects" finished-at="2026-04-16T08:45:56 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method is-config="true" signature="createExtentTest(java.lang.reflect.Method)[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:56 IST" name="createExtentTest" finished-at="2026-04-16T08:45:56 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void UIVerificationTest.dashboardTest.verifyDashboardUIElementsVisibility()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createExtentTest -->
+        <test-method signature="verifyDashboardUIElementsVisibility()[pri:4, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:56 IST" name="verifyDashboardUIElementsVisibility" finished-at="2026-04-16T08:45:56 IST" duration-ms="62" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDashboardUIElementsVisibility -->
+        <test-method is-config="true" signature="createExtentTest(java.lang.reflect.Method)[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:56 IST" name="createExtentTest" finished-at="2026-04-16T08:45:56 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void UIVerificationTest.dashboardTest.verifyLogoutLoginIsUnsuccessful()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createExtentTest -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:56 IST" name="initPageObjects" finished-at="2026-04-16T08:45:56 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method signature="verifyLogoutLoginIsUnsuccessful()[pri:5, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:56 IST" name="verifyLogoutLoginIsUnsuccessful" finished-at="2026-04-16T08:45:56 IST" duration-ms="677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogoutLoginIsUnsuccessful -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:56 IST" name="closeBrowser" finished-at="2026-04-16T08:45:57 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:UIVerificationTest.dashboardTest@6913c1fb]" started-at="2026-04-16T08:45:57 IST" name="flushReport" finished-at="2026-04-16T08:45:57 IST" duration-ms="203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- UIVerificationTest.dashboardTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>
